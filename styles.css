@@ -98,8 +98,25 @@ figcaption { padding: 12px 18px; color: #bdcbe4; font-size: .8rem; }
 .benefit-icon { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 22px; border: 1px solid #477c9d; border-radius: 10px; color: #9ce8f8; font-size: 1.35rem; }
 .product-intro { display: grid; margin-bottom: 14px; }
 .product-intro > div { padding: 28px 25px; }.product-intro img { width: 100%; height: auto; }
-.application img { width: 100%; height: auto; }
-.application-copy { padding: 24px; }
+.application { display: flex; flex-direction: column; }
+.application img { width: calc(100% - 28px); height: auto; margin: 14px 14px 0; border-radius: 10px; box-shadow: 0 6px 18px rgba(160, 160, 160, .45); }
+.application-copy { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: 24px; }
+.application-copy > p { margin-bottom: 32px; }
+.application-spec-link { margin-top: auto; }
+.application-detail { padding-bottom: 1px; }
+.application-detail > .section-heading { max-width: 900px; }
+.application-detail h1 { font-size: clamp(1.7rem, 4vw, 2.7rem); white-space: normal; }
+.application-detail .story-beats { margin-bottom: 28px; }
+.application-detail .story-illustration img { opacity: .66; }
+.application-detail .story-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.application-spec-table { width: 100%; border-collapse: collapse; min-width: 560px; }
+.application-spec-table th, .application-spec-table td { padding: 14px 16px; border-bottom: 1px solid #394665; text-align: left; vertical-align: top; }
+.application-spec-table thead th { color: #a8eafd; font-size: .82rem; letter-spacing: .04em; }
+.application-spec-table tbody tr:last-child th, .application-spec-table tbody tr:last-child td { border-bottom: 0; }
+.application-spec-table tbody th { color: #edf5ff; font-weight: 600; }
+.application-spec-wrap { margin: 20px 0 30px; overflow-x: auto; border: 1px solid #394665; border-radius: 14px; background: rgba(8, 17, 39, .5); }
+.application-spec-table caption { padding: 16px; color: #bdcbe4; text-align: left; }
+.application-spec-blocks { margin-top: 26px; }
 .image-note { color: #c3d0e7; font-size: .82rem; }
 .footer { padding-bottom: 24px; }
 .contact-block { display: grid; gap: 35px; padding: 30px 24px; background: linear-gradient(130deg, #13305b, #211d4b); }
