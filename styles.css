@@ -68,6 +68,31 @@ figcaption { padding: 12px 18px; color: #bdcbe4; font-size: .8rem; }
 .tech-item { display: flex; gap: 18px; padding: 20px 0; border-bottom: 1px solid #394665; }
 .tech-item:last-child { border-bottom: 0; }.tech-item > span { color: #9be4f7; font-size: .8rem; font-weight: 700; }
 .tech-item p { margin: 8px 0 0; }
+.technology-details-link { margin-top: 20px; }
+.technology-story { padding-top: 36px; }
+.solution-story { padding-bottom: 1px; }
+.technology-story > .section-heading { max-width: 900px; }
+.story-intro, .story-section { margin-bottom: 28px; }
+.story-intro p, .story-section > p { max-width: 900px; }
+.story-section h2 { margin-bottom: 16px; font-size: clamp(1.5rem, 3.5vw, 2.2rem); }
+.story-beats { display: grid; gap: 14px; margin-top: 22px; }
+.story-beat { padding: 24px; }
+.story-beat h3 { margin-bottom: 10px; }
+.story-beat p { margin: 0; }
+.story-beat strong { color: #a8eafd; }
+.story-poster { margin: 28px 0; }
+.story-poster button { display: block; width: 100%; padding: 0; border: 1px solid #344365; border-radius: 18px; overflow: hidden; background: #071126; cursor: zoom-in; }
+.story-poster img { width: 100%; height: auto; }
+.story-poster figcaption { text-align: center; }
+.story-illustration { margin: 28px 0 36px; }
+.poster-dialog { width: min(96vw, 1600px); max-width: none; max-height: 94vh; padding: 16px; border: 1px solid #647391; border-radius: 14px; background: #081127; color: #f5f8ff; }
+.poster-dialog::backdrop { background: rgba(2, 6, 18, .88); }
+.poster-dialog img { max-width: 100%; max-height: calc(94vh - 80px); width: auto; height: auto; margin: 0 auto; object-fit: contain; }
+.poster-dialog form { display: flex; justify-content: flex-end; margin-bottom: 10px; }
+.poster-dialog .button { min-height: 44px; }
+.story-actions { margin: 30px 0 80px; }
+.language-control { display: flex; justify-content: flex-end; margin-bottom: 24px; }
+.language-control select { min-height: 44px; padding: 0 12px; }
 .benefit, .product { padding: 25px; }
 .benefits-image { width: 100%; height: auto; margin-bottom: 14px; }
 .benefit-icon { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 22px; border: 1px solid #477c9d; border-radius: 10px; color: #9ce8f8; font-size: 1.35rem; }
@@ -96,6 +121,7 @@ figcaption { padding: 12px 18px; color: #bdcbe4; font-size: .8rem; }
   .technology-grid, .product-intro, .contact-block { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; }
   .contact-images { grid-column: 1 / -1; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .technology-copy { padding: 24px 32px; }.contact-block { padding: 48px; }
+  .story-beats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 1024px) {
   .header-inner { flex-wrap: nowrap; }.header-controls { order: 2; }.js .menu-toggle { display: none; }
