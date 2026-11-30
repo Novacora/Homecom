@@ -29,7 +29,7 @@
       <div class="story-beats">
         <article class="block story-beat">
           <h3 data-i18n="solutionApproachHeading">FOPLP + TSC solution approach</h3>
-          <p data-i18n="aiApproach">Panel-level reconstruction and a top-integrated, ultra-low thermal-resistance heat path bring thermal distribution into system design. The architecture is designed to eliminate standalone heat sinks and support customizable vertical power delivery.</p>
+          <p data-i18n="aiApproach">Panel-level reconstruction and a top-integrated, ultra-low thermal-resistance heat path bring thermal distribution into system design. Integrating the thermal path into the package and system cooling can significantly reduce or eliminate the need for discrete heat sinks. Final thermal solution depends on power level, ambient conditions, and system cooling method (air / liquid / cold plate). The architecture also supports customizable vertical power delivery.</p>
         </article>
         <article class="block story-beat">
           <h3 data-i18n="applicationRangeHeading">Application range</h3>
@@ -60,16 +60,16 @@
             <tr><th scope="row" data-i18n="voltageParameter">Vds / Vce rating</th><td>600–1200 V <span data-i18n="voltageClass">class</span></td></tr>
             <tr><th scope="row" data-i18n="currentParameter">Continuous current</th><td>10–100 A</td></tr>
             <tr><th scope="row" data-i18n="frequencyParameter">Switching frequency</th><td>50–200 kHz</td></tr>
-            <tr><th scope="row" data-i18n="junctionParameter">Junction temperature</th><td data-i18n="upTo175">Up to 175°C</td></tr>
+            <tr><th scope="row" data-i18n="junctionParameter">Junction temperature</th><td data-i18n="junctionRating">Junction temperature rating up to 150–175°C (device- and material-dependent; SiC/GaN typically support higher continuous operation than standard Si)</td></tr>
             <tr><th scope="row" data-i18n="designFocusParameter">Design focus</th><td data-i18n="aiStage1Focus">Low switching and conduction losses for efficient rack- or bus-level bulk power delivery.</td></tr>
-            <tr><th colspan="2" scope="rowgroup" data-i18n="aiStage2">Stage 2 — Ultra-low-voltage VPD</th></tr>
-            <tr><th scope="row" data-i18n="powerDeliveryParameter">Power delivery</th><td data-i18n="gpuCoreDelivery">Ultra-low voltage directly to GPU / accelerator core</td></tr>
+            <tr><th colspan="2" scope="rowgroup" data-i18n="aiStage2">Stage 2 — Low-voltage VPD</th></tr>
+            <tr><th scope="row" data-i18n="powerDeliveryParameter">Power delivery</th><td data-i18n="gpuCoreDelivery">Low-voltage stage feeding the final VRM / VPD to GPU core (core voltage typically &lt;1 V)</td></tr>
             <tr><th scope="row" data-i18n="deviceTypesParameter">Common device types</th><td>Si MOSFET, GaN HEMT, IPM</td></tr>
-            <tr><th scope="row" data-i18n="voltageParameter">Vds rating</th><td data-i18n="aiFinalStageVoltage">20–60 V (lower for final stage)</td></tr>
+            <tr><th scope="row" data-i18n="voltageParameter">Vds rating</th><td data-i18n="aiFinalStageVoltage">20–60 V for intermediate low-voltage stage; lower voltage devices (e.g. &lt;40 V) for final stage</td></tr>
             <tr><th scope="row" data-i18n="currentParameter">Continuous Ids</th><td data-i18n="aiPhaseCurrent">50–300+ A per phase / multi-phase</td></tr>
             <tr><th scope="row" data-i18n="resistanceParameter">Rds(on)</th><td>0.5–5 mΩ</td></tr>
             <tr><th scope="row" data-i18n="frequencyParameter">Switching frequency</th><td>500 kHz–2 MHz+</td></tr>
-            <tr><th scope="row" data-i18n="junctionParameter">Junction temperature</th><td data-i18n="upTo150175">Up to 150–175°C</td></tr>
+            <tr><th scope="row" data-i18n="junctionParameter">Junction temperature</th><td data-i18n="junctionRating">Junction temperature rating up to 150–175°C (device- and material-dependent; SiC/GaN typically support higher continuous operation than standard Si)</td></tr>
             <tr><th scope="row" data-i18n="packageParameter">Package design</th><td data-i18n="multiDiePackage">Multi-die parallel capability with direct top-side cooling integration.</td></tr>
           </tbody>
         </table>
@@ -79,11 +79,11 @@
     <section class="story-beats application-spec-blocks">
       <article class="block story-beat">
         <h3 data-i18n="customizationHeading">Customizable parameters</h3>
-        <p data-i18n="aiCustomization">Two-stage VPD device customization across multiple power levels; SiC and GaN options for Stage 1 and ultra-low-voltage Stage 2; low on-resistance, high current density, and high voltage withstand. Panel-level testing efficiency is stated to improve by more than 50×. Package size and thermal-management parameters can be tailored to requirements.</p>
+        <p data-i18n="aiCustomization">Two-stage VPD device customization across multiple power levels; SiC and GaN options for Stage 1 and low-voltage Stage 2; low on-resistance, high current density, and high voltage withstand. Panel-level testing can substantially improve test throughput compared with conventional individual package testing (example: &gt;50× in optimized flows). Package size and thermal-management parameters can be tailored to requirements.</p>
       </article>
       <article class="block story-beat">
         <h3 data-i18n="systemBenefitsHeading">System benefits</h3>
-        <p data-i18n="aiBenefits">Potential energy-consumption reduction of 30%–40%, while addressing thermal and power limits for next-generation AI accelerators and VPD supplies.</p>
+        <p data-i18n="aiBenefits">Potential significant reduction in system energy consumption and PDN losses while addressing thermal and power limits for next-generation AI accelerators and VPD supplies. Actual gain depends on baseline architecture and thermal conditions; these are not guaranteed specifications.</p>
       </article>
     </section>
     <div class="story-actions">
